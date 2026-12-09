@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Advent of Code asks not to share puzzle inputs or text
+data.txt
+instructions.txt
