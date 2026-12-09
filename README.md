@@ -24,6 +24,17 @@ Most years I start strong, then skip ahead or give up on the harder puzzles. Thi
 2. **Pseudocode.** I plan the implementation before touching the keyboard.
 3. **Python.** I write the solution, then run it against the examples before the real input.
 
+## A note on AI
+
+If the code and docstrings here look AI-generated, here is where the line sits. **Every solution is my own thinking.** I sometimes use AI for a hint when I'm stuck, to help fix a broken piece, or to sanity-check my reasoning.
+
+I also use it for two supporting jobs:
+
+- generating test files that check my solutions against the puzzle examples, and
+- turning my messy whiteboard notes into the clear explanations in each docstring, so others can follow my approach.
+
+**I'm doing this to get better at coding and problem-solving, which I love, so the thinking stays mine.** I'm not competing on any leaderboard; it's just a fun puzzle I want to try each day.
+
 ## Repository layout
 
 ```
@@ -34,8 +45,6 @@ Day N/
 ├── part2.py           # Part 2 solution
 └── run_tests.py       # unit tests built from the puzzle examples (and extra edge cases)
 ```
-
-Day 3 also has a `tests/` folder holding the test grids for both parts.
 
 ## Running a solution
 
@@ -54,14 +63,3 @@ To run a day's tests, run them from inside that day's folder, since the tests im
 cd "Day 5"
 python run_tests.py
 ```
-
-## A note on AI
-
-If the code and docstrings here look AI-generated, here is where the line sits. **Every solution is my own thinking.** I sometimes use AI for a hint when I'm stuck, to help fix a broken piece, or to sanity-check my reasoning.
-
-I also use it for two supporting jobs:
-
-- generating test files that check my solutions against the puzzle examples, and
-- turning my messy whiteboard notes into the clear explanations in each docstring, so others can follow my approach.
-
-I'm doing this to get better at coding and problem-solving, which I love, so the thinking stays mine.
